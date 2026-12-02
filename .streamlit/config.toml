@@ -1,0 +1,14 @@
+# Base look used before the in-app theme picker applies its own skin.
+[theme]
+base = "dark"
+primaryColor = "#7c5cff"
+backgroundColor = "#0a0f1f"
+secondaryBackgroundColor = "#141c3a"
+textColor = "#eaf0ff"
+font = "sans serif"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
